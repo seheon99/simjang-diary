@@ -9,6 +9,8 @@
   누구도 읽어볼 수 없는 나만의 인공지능 일기장. 심장
 </p>
 
+<div align="center">
+
 <table>
   <tr>
     <td align="center"><img src="https://github.com/user-attachments/assets/37faa388-3ded-4535-8c00-13f468c88876" width="220" alt="일기 달력 화면"></td>
@@ -28,6 +30,8 @@
     </td>
   </tr>
 </table>
+
+</div>
 
 <p align="center">
   <img alt="GitHub License" src="https://img.shields.io/github/license/seheon99/simjang-diary">
