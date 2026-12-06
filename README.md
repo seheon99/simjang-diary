@@ -35,6 +35,19 @@
 
 파인튜닝된 소형 언어 모델을 기기 내부에서 담아 사용자의 일기를 서버로 전송하지 않고 답글을 작성합니다.
 
+<table>
+  <tr>
+    <td align="center"><img src="https://github.com/user-attachments/assets/37faa388-3ded-4535-8c00-13f468c88876" width="220" alt="일기 달력 화면"></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/5a7c0320-e638-40c3-95a8-913146f3a260" width="220" alt="일기 작성 화면"></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/4adb2b47-5241-44c3-85ae-849452109dd1" width="220" alt="AI 답글 다시 만들기 화면"></td>
+  </tr>
+  <tr>
+    <th align="center">일기 달력</th>
+    <th align="center">일기 작성</th>
+    <th align="center">AI 답글 다시 만들기</th>
+  </tr>
+</table>
+
 ## 문제 해결
 
 - MLX 캐시 메모리 관리: https://github.com/seheon99/simjang-diary/pull/6
