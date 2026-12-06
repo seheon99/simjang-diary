@@ -9,11 +9,25 @@
   누구도 읽어볼 수 없는 나만의 인공지능 일기장. 심장
 </p>
 
-<p align="center">
-  <a href="#주요-기능"><strong>주요 기능</strong></a> .
-  <a href="#문제-해결"><strong>문제 해결</strong></a> .
-  <a href="#기술-스택"><strong>기술 스택</strong></a>
-</p>
+<table>
+  <tr>
+    <td align="center"><img src="https://github.com/user-attachments/assets/37faa388-3ded-4535-8c00-13f468c88876" width="220" alt="일기 달력 화면"></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/5a7c0320-e638-40c3-95a8-913146f3a260" width="220" alt="일기 작성 화면"></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/4adb2b47-5241-44c3-85ae-849452109dd1" width="220" alt="AI 답글 다시 만들기 화면"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>일기 달력</strong></td>
+    <td align="center"><strong>일기 작성</strong></td>
+    <td align="center"><strong>AI 답글 다시 만들기</strong></td>
+  </tr>
+  <tr>
+    <td colspan="3" align="center">
+      <a href="#주요-기능"><strong>주요 기능</strong></a> ·
+      <a href="#문제-해결"><strong>문제 해결</strong></a> ·
+      <a href="#파인튜닝"><strong>파인튜닝</strong></a>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <img alt="GitHub License" src="https://img.shields.io/github/license/seheon99/simjang-diary">
@@ -34,19 +48,6 @@
 **온디바이스 언어 모델**
 
 파인튜닝된 소형 언어 모델을 기기 내부에서 담아 사용자의 일기를 서버로 전송하지 않고 답글을 작성합니다.
-
-<table>
-  <tr>
-    <td align="center"><img src="https://github.com/user-attachments/assets/37faa388-3ded-4535-8c00-13f468c88876" width="220" alt="일기 달력 화면"></td>
-    <td align="center"><img src="https://github.com/user-attachments/assets/5a7c0320-e638-40c3-95a8-913146f3a260" width="220" alt="일기 작성 화면"></td>
-    <td align="center"><img src="https://github.com/user-attachments/assets/4adb2b47-5241-44c3-85ae-849452109dd1" width="220" alt="AI 답글 다시 만들기 화면"></td>
-  </tr>
-  <tr>
-    <th align="center">일기 달력</th>
-    <th align="center">일기 작성</th>
-    <th align="center">AI 답글 다시 만들기</th>
-  </tr>
-</table>
 
 ## 문제 해결
 
