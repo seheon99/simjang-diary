@@ -22,6 +22,9 @@ concurrency:
 
 jobs:
   build:
+    permissions:
+      contents: read
+      pages: read
     runs-on: ubuntu-latest
     defaults:
       run:
@@ -35,6 +38,19 @@ jobs:
         with:
           package_json_file: web/package.json
       - run: pnpm install --frozen-lockfile
+      - name: Resolve the configured Pages origin
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          # Use the custom hostname even while the HTTPS certificate is provisioning.
+          domain=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq 'select(.build_type == "workflow") | .cname | strings')
+          if [[ ! "$domain" =~ ^([a-zA-Z0-9]([a-zA-Z0-9-]*[a-zA-Z0-9])?\.)+[a-zA-Z][a-zA-Z0-9-]*$ ]]; then
+            echo "A GitHub Pages custom hostname is required." >&2
+            exit 1
+          fi
+          printf 'BASE_URL=https://%s\n' "$domain" >> "$GITHUB_ENV"
       - run: pnpm build:pages
       - run: pnpm verify:pages
       - uses: actions/upload-pages-artifact@v5

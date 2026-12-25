@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "build:pages": "BUILD_TARGET=pages BASE_URL=https://diary.seheon.kr next build && node scripts/add-pages-aliases.mjs",
+    "build:pages": "BUILD_TARGET=pages next build && node scripts/add-pages-aliases.mjs",
     "verify:pages": "node --test scripts/verify-pages.mjs",
     "start": "next start",
     "lint": "eslint"

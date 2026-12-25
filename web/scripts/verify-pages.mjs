@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { readFile, stat } from "node:fs/promises";
 import { test } from "node:test";
 
+const testOrigin = "https://pages.invalid";
 const output = new URL("../out/", import.meta.url);
 const routes = [
   ["/", "심장"],
@@ -48,8 +49,8 @@ test("pages link to root URLs and ship their scripts, styles and fonts", async (
       if (asset.endsWith(".css")) {
         const css = await readFile(file, "utf8");
         for (const [, font] of css.matchAll(/url\(["']?([^)"']+\.woff2)["']?\)/g)) {
-          const fontFile = new URL(font, new URL(asset, "https://diary.seheon.kr"));
-          assert.equal(fontFile.origin, "https://diary.seheon.kr");
+          const fontFile = new URL(font, new URL(asset, testOrigin));
+          assert.equal(fontFile.origin, testOrigin);
           assert.ok((await stat(new URL(`.${fontFile.pathname}`, output))).size > 0, font);
         }
       }
