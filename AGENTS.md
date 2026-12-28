@@ -8,7 +8,7 @@ Read `docs/agents/issue-tracker.md` when creating or updating issues, naming a T
 
 ### Triage status
 
-Read `docs/agents/triage-labels.md` when applying a triage role or updating Status on the 심장 GitHub Project. Add any new or missing issue to Project 6 before setting its Status.
+Read `docs/agents/triage-labels.md` when applying a triage role or updating Status on the GitHub Project. Add any new or missing issue to the GitHub Project before setting its Status.
 
 ### Domain docs
 
